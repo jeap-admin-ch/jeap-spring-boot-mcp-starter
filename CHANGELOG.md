@@ -8,9 +8,9 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [1.9.0] - 2026-12-01
 
 ### Changed
-
 - Update parent from 12.0.0 to 12.0.1
 - Publish releases to Maven Central again
+- update jeap-starter from 25.35.0 to 25.37.0
 
 ## [1.8.0] - 2026-11-25
 
