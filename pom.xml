@@ -34,7 +34,7 @@
 
     <artifactId>jeap-spring-boot-mcp-starter-parent</artifactId>
     <name>${project.groupId}:${project.artifactId}</name>
-    <version>1.17.0-SNAPSHOT</version>
+    <version>1.18.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <modules>
@@ -44,7 +44,7 @@
 
     <properties>
         <maven.javadoc.skip>false</maven.javadoc.skip>
-        <jeap-starter.version>25.45.0</jeap-starter.version>
+        <jeap-starter.version>25.46.0</jeap-starter.version>
     </properties>
 
     <dependencyManagement>
