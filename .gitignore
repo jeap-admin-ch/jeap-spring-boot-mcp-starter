@@ -1,6 +1,5 @@
 HELP.md
 target/
-!.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**
 !**/src/test/**
 *.versionsBackup
@@ -21,3 +20,7 @@ target/
 *.ipr
 
 *.log
+
+# Maven wrapper: only-script, no jar, no mvnw.cmd
+.mvn/wrapper/maven-wrapper.jar
+mvnw.cmd
